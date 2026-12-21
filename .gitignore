@@ -1,0 +1,24 @@
+# Python Virtual Environments
+.venv/
+.venv_old/
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+dist/
+dist-ssr/
+
+# Environment files (sensitive credentials)
+.env
+.env.production
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Large files (GitHub rejects files > 100MB)
+*.zip
+*.tar.gz
+*.h5
+python/model2_84percentacc.h5
